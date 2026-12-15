@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+  <rect width="420" height="420" fill="#ffffff"/>
+  <rect x="16" y="16" width="388" height="388" fill="none" stroke="#526256" stroke-width="2"/>
+  <text x="210" y="60" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#526256" letter-spacing="2">AEVI</text>
+  <!-- 模拟二维码定位角 -->
+  <g fill="#1d1d1b">
+    <rect x="48" y="90" width="70" height="70"/><rect x="56" y="98" width="54" height="54" fill="#fff"/><rect x="68" y="110" width="30" height="30"/>
+    <rect x="302" y="90" width="70" height="70"/><rect x="310" y="98" width="54" height="54" fill="#fff"/><rect x="322" y="110" width="30" height="30"/>
+    <rect x="48" y="300" width="70" height="70"/><rect x="56" y="308" width="54" height="54" fill="#fff"/><rect x="68" y="320" width="30" height="30"/>
+  </g>
+  <!-- 随机码点（固定图案） -->
+  <g fill="#1d1d1b">
+    <rect x="140" y="92" width="14" height="14"/><rect x="162" y="92" width="14" height="14"/><rect x="196" y="92" width="14" height="14"/><rect x="228" y="92" width="14" height="14"/><rect x="264" y="92" width="14" height="14"/>
+    <rect x="140" y="114" width="14" height="14"/><rect x="180" y="114" width="14" height="14"/><rect x="214" y="114" width="14" height="14"/><rect x="250" y="114" width="14" height="14"/><rect x="284" y="114" width="14" height="14"/>
+    <rect x="48" y="180" width="14" height="14"/><rect x="84" y="180" width="14" height="14"/><rect x="120" y="180" width="14" height="14"/><rect x="162" y="180" width="14" height="14"/><rect x="204" y="180" width="14" height="14"/>
+    <rect x="248" y="180" width="14" height="14"/><rect x="290" y="180" width="14" height="14"/><rect x="332" y="180" width="14" height="14"/>
+    <rect x="60" y="204" width="14" height="14"/><rect x="106" y="204" width="14" height="14"/><rect x="150" y="204" width="14" height="14"/><rect x="196" y="204" width="14" height="14"/>
+    <rect x="240" y="204" width="14" height="14"/><rect x="286" y="204" width="14" height="14"/><rect x="330" y="204" width="14" height="14"/>
+    <rect x="48" y="228" width="14" height="14"/><rect x="92" y="228" width="14" height="14"/><rect x="138" y="228" width="14" height="14"/><rect x="180" y="228" width="14" height="14"/>
+    <rect x="226" y="228" width="14" height="14"/><rect x="272" y="228" width="14" height="14"/><rect x="318" y="228" width="14" height="14"/>
+    <rect x="140" y="308" width="14" height="14"/><rect x="180" y="308" width="14" height="14"/><rect x="220" y="308" width="14" height="14"/><rect x="264" y="308" width="14" height="14"/>
+    <rect x="140" y="332" width="14" height="14"/><rect x="164" y="332" width="14" height="14"/><rect x="204" y="332" width="14" height="14"/><rect x="248" y="332" width="14" height="14"/><rect x="284" y="332" width="14" height="14"/>
+    <rect x="140" y="356" width="14" height="14"/><rect x="176" y="356" width="14" height="14"/><rect x="212" y="356" width="14" height="14"/><rect x="256" y="356" width="14" height="14"/>
+  </g>
+  <text x="210" y="398" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a8a84">占位图 · 请在后台替换为真实小程序码</text>
+</svg>
